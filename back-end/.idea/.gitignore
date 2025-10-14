@@ -1,0 +1,60 @@
+# --------------------------------------------
+# Node.js and npm dependencies
+# --------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+
+# --------------------------------------------
+# Build output / distribution files
+# --------------------------------------------
+dist/
+build/
+out/
+coverage/
+.tmp/
+.cache/
+.next/
+.nuxt/
+.vite/
+.svelte-kit/
+
+# --------------------------------------------
+# Environment and local configuration
+# --------------------------------------------
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# --------------------------------------------
+# Editor and IDE files
+# --------------------------------------------
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.log
+
+# --------------------------------------------
+# OS generated files
+# --------------------------------------------
+.DS_Store
+ehthumbs.db
+Icon?
+desktop.ini
+
+# --------------------------------------------
+# Miscellaneous
+# --------------------------------------------
+*.local
+*.bak
+*.tmp
+*.old
